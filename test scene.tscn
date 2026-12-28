@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bcqwpl73pl6m0"]
+
+[ext_resource type="Texture2D" uid="uid://dsjh2lff3rw3n" path="res://icon.svg" id="1_k4b76"]
+
+[node name="TextureRect" type="TextureRect" unique_id=870725438]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_k4b76")
